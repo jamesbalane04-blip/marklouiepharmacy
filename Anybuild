@@ -1,3 +1,4 @@
+
 load("//anybuild/tools:php.bzl", "php_build", "php_config", "php_serve")
 
 config = php_config(
@@ -9,8 +10,4 @@ config = php_config(
 
 build = php_build(config)
 
-php_serve(
-    config,
-    build,
-    name = "marklouiepharmacy",
-)
+php_serve(config, build, name = "marklouiepharmacy")
